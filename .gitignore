@@ -1,0 +1,7 @@
+.venv/
+jul/
+data/processed/
+checkpoints/
+__pycache__/
+*.pyc
+.pytest_cache/
